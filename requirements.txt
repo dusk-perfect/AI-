@@ -1,0 +1,3 @@
+# promptlib Web 版依赖
+# 命令行版无需任何依赖，仅 Web 版需要 Flask
+Flask>=2.0

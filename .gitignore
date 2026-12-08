@@ -6,6 +6,10 @@ __pycache__/
 venv/
 .env
 
+# 用户数据与导出（不纳入版本控制）
+my_prompts.json
+exports/
+
 # IDE
 .idea/
 .vscode/
